@@ -1,17 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JavaScript Final Task</title>
+    <title>Product Store</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>JavaScript Final Task</h1>
+    <header>
+        <h1>🛒 Product Store</h1>
+    </header>
+
+    <section class="controls">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Product..."
+        >
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="jewelery">Jewellery</option>
+            <option value="men's clothing">Men's Clothing</option>
+            <option value="women's clothing">Women's Clothing</option>
+        </select>
+
+        <select id="priceFilter">
+            <option value="all">All Prices</option>
+            <option value="100">Below $100</option>
+            <option value="above100">Above $100</option>
+        </select>
+
+        <select id="displayFilter">
+            <option value="all">Display All</option>
+            <option value="first5">First 5 Products</option>
+            <option value="last5">Last 5 Products</option>
+        </select>
+
+        <select id="specialFilter">
+            <option value="all">Special Products</option>
+            <option value="highestRated">Highest Rated</option>
+            <option value="cheapest">Cheapest Product</option>
+            <option value="costliest">Costliest Product</option>
+        </select>
+
+    </section>
+
+    <h2 id="productCount">Total Products : 0</h2>
+
+    <div id="products"></div>
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
